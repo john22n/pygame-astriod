@@ -1,2 +1,14 @@
 venv/
 __pycache__/
+
+# Local credentials and environment overrides
+.env
+.env.*
+application_default_credentials.json
+service-account*.json
+*.pem
+*.p12
+*.pfx
+!.env.example
+!.env.sample
+!.env.template
